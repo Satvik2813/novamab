@@ -11,7 +11,7 @@ const focusAreas = [
 ];
 ---
 <SiteLayout title="Diagnostic focus | Nova mAb Biosciences" description="Explore Nova mAb’s recombinant antibody development and early IHC feasibility research across six cancer diagnostic markers." currentPage="/diagnostics">
-  <PageMasthead title="Diagnostic focus" description="Recombinant antibody development for cancer biomarker detection, pathology and immunohistochemistry." />
+  <PageMasthead title="Diagnostic focus" description="Recombinant antibody development for cancer biomarker detection, pathology and immunohistochemistry." image="/assets/tissue-staining.webp" caption="Illustrative tissue micrograph" />
   <section class="section" id="proof-of-concept" aria-labelledby="poc-title">
     <div class="shell">
       <div class="evidence-intro">
@@ -47,6 +47,10 @@ const focusAreas = [
           <article class="purpose" id={area.id}><h3>{area.title}</h3><p>{area.body}</p></article>
         ))}
       </div>
+      <figure class="ihc-reference">
+        <img src="/assets/ihc-comparison.webp" width="920" height="707" loading="lazy" alt="Illustrative comparison of negative and positive estrogen and progesterone receptor staining">
+        <figcaption>Illustrative comparison of positive and negative ER and PR staining.</figcaption>
+      </figure>
     </div>
   </section>
   <CallToAction title="Discuss diagnostic development" description="Connect with Nova mAb about diagnostic antibodies and IHC applications." href="/contact#diagnostic-enquiries" label="Contact the team" />

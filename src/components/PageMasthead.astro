@@ -3,10 +3,14 @@ interface Props {
   title: string;
   description: string;
   label?: string;
+  image?: string;
+  caption?: string;
 }
-const { title, description, label } = Astro.props;
+const { title, description, label, image, caption } = Astro.props;
 ---
-<section class="masthead">
+<section class:list={["masthead", { "masthead-with-image": image }]}>
+  {image && <img class="masthead-photo" src={image} alt="" fetchpriority="high">}
+
   <div class="shell">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="/">Home</a>
@@ -16,5 +20,6 @@ const { title, description, label } = Astro.props;
     {label && <p class="eyebrow">{label}</p>}
     <h1>{title}</h1>
     <p class="masthead-description">{description}</p>
+    {caption && <p class="masthead-caption">{caption}</p>}
   </div>
 </section>
