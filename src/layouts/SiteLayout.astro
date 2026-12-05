@@ -1,0 +1,104 @@
+---
+import "../styles/site.css";
+
+interface Props {
+  title: string;
+  description: string;
+  currentPage: string;
+}
+
+const { title, description, currentPage } = Astro.props;
+const navigation = [
+  { href: "company.html", label: "Company" },
+  { href: "technology.html", label: "Technology" },
+  { href: "diagnostics.html", label: "Diagnostics" },
+  { href: "leadership.html", label: "Leadership" },
+  { href: "partnerships.html", label: "Partnerships" },
+  { href: "contact.html", label: "Contact us" },
+];
+const company = "Nova mAb Biosciences Private Limited";
+const email = "mukesh.gandhari@novamabbio.com";
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0c2c40">
+    <meta name="description" content={description}>
+    <meta property="og:title" content={title}>
+    <meta property="og:description" content={description}>
+    <title>{title}</title>
+    <link rel="icon" href="assets/nova-mab-icon.png" type="image/png">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Nova mAb Biosciences home">
+          <img src="assets/nova-mab-logo.webp" width="600" height="189" alt="">
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+        <nav class="nav" id="navigation" aria-label="Main navigation">
+          {navigation.map(({ href, label }) => (
+            <a href={href} class:list={{ "button button-nav": href === "contact.html" }} aria-current={href === currentPage ? "page" : undefined}>{label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <footer class="footer">
+      <div class="shell">
+        <div class="footer-top">
+          <div class="footer-identity">
+            <a class="brand" href="index.html" aria-label="Nova mAb Biosciences home">
+              <img src="assets/nova-mab-logo.webp" width="600" height="189" alt="">
+            </a>
+            <p>{company}</p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            {navigation.map(({ href, label }) => (
+              <a href={href} aria-current={href === currentPage ? "page" : undefined}>{label}</a>
+            ))}
+          </nav>
+          <div class="footer-contact">
+            <strong>General enquiries</strong>
+            <a href={`mailto:${email}`}>{email}</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <small>© 2026 {company}</small>
+          <a href="#main">Back to top</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const menuButton = document.querySelector<HTMLButtonElement>(".menu-toggle");
+      const navigation = document.querySelector<HTMLElement>("#navigation");
+
+      if (menuButton && navigation) {
+        document.documentElement.classList.add("has-menu");
+
+        const closeMenu = () => menuButton.setAttribute("aria-expanded", "false");
+
+        menuButton.addEventListener("click", () => {
+          const expanded = menuButton.getAttribute("aria-expanded") === "true";
+          menuButton.setAttribute("aria-expanded", String(!expanded));
+        });
+
+        navigation.addEventListener("click", (event) => {
+          if (event.target instanceof Element && event.target.closest("a")) closeMenu();
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+            closeMenu();
+            menuButton.focus();
+          }
+        });
+
+        matchMedia("(max-width: 920px)").addEventListener("change", closeMenu);
+      }
+    </script>
+  </body>
+</html>

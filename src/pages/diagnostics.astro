@@ -1,0 +1,31 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import PageMasthead from "../components/PageMasthead.astro";
+import CallToAction from "../components/CallToAction.astro";
+---
+<SiteLayout title="Diagnostic focus | Nova mAb Biosciences" description="Nova mAb’s focus areas include recombinant monoclonal antibodies, cancer biomarker detection and immunohistochemistry." currentPage="diagnostics.html">
+  <PageMasthead title="Diagnostic focus" description="Antibody development for clinically relevant cancer biomarkers, pathology and immunohistochemistry." />
+  <section class="section"><div class="shell focus-list"><article class="focus-row" id="antibodies">
+            <img loading="lazy" src="assets/recombinant-antibody.webp" width="920" height="920" alt="Molecular illustration of a Y-shaped recombinant antibody">
+            <div class="focus-copy">
+              <h2>Recombinant monoclonal antibodies</h2>
+              <p>Development of high-specificity recombinant monoclonal antibodies targeting clinically relevant human proteins and cancer biomarkers.</p>
+            </div>
+          </article>
+<article class="focus-row" id="cancer-biomarkers">
+            <img loading="lazy" src="assets/tissue-staining.webp" width="920" height="518" alt="Microscopic image of stained tissue">
+            <div class="focus-copy">
+              <h2>Cancer diagnostic antibodies</h2>
+              <p>Development of diagnostic antibodies for cancer biomarker detection and tissue-based pathological applications.</p>
+            </div>
+          </article>
+<article class="focus-row" id="ihc">
+            <img class="ihc" loading="lazy" src="assets/ihc-comparison.webp" width="920" height="707" alt="Immunohistochemistry comparison showing negative and positive ER and PR staining">
+            <div class="focus-copy">
+              <h2>Immunohistochemistry solutions</h2>
+              <p>Development and validation of primary antibodies and diagnostic IHC solutions for pathology laboratories and hospitals.</p>
+            </div>
+          </article>
+</div></section>
+  <CallToAction title="Discuss diagnostic development" description="Connect with Nova mAb about diagnostic antibodies and IHC applications." href="contact.html#diagnostic-enquiries" label="Contact the team" />
+</SiteLayout>

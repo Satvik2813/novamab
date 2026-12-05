@@ -1,0 +1,35 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import PageMasthead from "../components/PageMasthead.astro";
+import CallToAction from "../components/CallToAction.astro";
+---
+<SiteLayout title="Our company | Nova mAb Biosciences" description="Learn about Nova mAb Biosciences, its focus on cancer diagnostics and its vision and mission." currentPage="company.html">
+  <PageMasthead title="Our company" description="Nova mAb Biosciences Private Limited is an Indian biotechnology company developing recombinant monoclonal antibodies for cancer diagnostics." />
+  <section class="section" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="intro-grid">
+          <div>
+            <p class="eyebrow">Our purpose</p>
+            <h2 id="about-title">Building diagnostic antibody technology in India</h2>
+          </div>
+          <div class="body-copy">
+            <p>Nova mAb Biosciences Private Limited is an emerging biotechnology company dedicated to the research, development and commercialization of innovative recombinant monoclonal antibodies and advanced cancer diagnostic solutions.</p>
+            <p>We aim to strengthen India’s indigenous biotechnology and diagnostic ecosystem by developing reliable, affordable, high-quality antibody-based products for cancer detection and tissue-based diagnostics. Our core focus is on clinically relevant cancer biomarkers, with applications in immunohistochemistry (IHC), pathology and other diagnostic platforms.</p>
+            <p>By building an integrated antibody development and manufacturing platform in India, we aim to reduce dependence on imported diagnostic antibodies and meet the needs of Indian and international healthcare markets. We believe that access to quality diagnostic reagents supports accurate disease identification, informed clinical decisions and better patient outcomes.</p>
+          </div>
+        </div>
+        <div class="company-photo"><img loading="lazy" src="assets/biomanufacturing.webp" width="1920" height="960" alt="Illustrative view of biomanufacturing equipment"></div>
+        <div class="purpose-grid" id="vision-mission">
+          <article class="purpose">
+            <h3>Our vision</h3>
+            <p>To become a globally recognized biotechnology company in recombinant monoclonal antibodies and innovative cancer diagnostic solutions, contributing to better healthcare through indigenous scientific innovation.</p>
+          </article>
+          <article class="purpose">
+            <h3>Our mission</h3>
+            <p>To develop and deliver high-quality, affordable and reliable antibody-based diagnostic products through advanced research, innovation and scalable manufacturing technologies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  <CallToAction title="Meet our leadership" description="Get to know the team guiding Nova mAb’s science, strategy and operations." href="leadership.html" label="View leadership" />
+</SiteLayout>

@@ -1,0 +1,18 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  href: string;
+  label: string;
+}
+const { title, description, href, label } = Astro.props;
+---
+<section class="cta">
+  <div class="shell cta-inner">
+    <div>
+      <h2>{title}</h2>
+      <p>{description}</p>
+    </div>
+    <a class="button button-mint" href={href}>{label}</a>
+  </div>
+</section>
