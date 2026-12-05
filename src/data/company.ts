@@ -10,6 +10,7 @@ export const locations = [
   },
   {
     name: "Registered office",
+    mapUrl: "https://maps.app.goo.gl/7DzhF6kJuA9jJFcP8?g_st=aw",
     lines: ["H No 10-3-32/9/23, 24 & 24A, Aikya", "East Marredpally, Nehrunagar, Secunderabad", "Hyderabad 500026, Telangana, India"],
   },
 ];

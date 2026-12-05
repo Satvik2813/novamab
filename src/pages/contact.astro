@@ -41,7 +41,7 @@ import { businessEmail, companyName, directionsLink, generalEmail, locations, sc
           <article class="location-card">
             <h3>{location.name}</h3>
             <address>{location.lines.map((line) => <span>{line}</span>)}</address>
-            <a class="text-link" href={directionsLink(location.lines)} aria-label={`Find the ${location.name.toLowerCase()} address on Google Maps`}>Find on Google Maps</a>
+            <a class="text-link" href={location.mapUrl ?? directionsLink(location.lines)} aria-label={`Find the ${location.name.toLowerCase()} address on Google Maps`}>Find on Google Maps</a>
           </article>
         ))}
       </div>
