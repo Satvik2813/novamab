@@ -12,7 +12,7 @@
     },
     {
       "source": "/company.html",
-      "destination": "/about-us",
+      "destination": "/company",
       "permanent": true
     },
     {
@@ -38,6 +38,11 @@
     {
       "source": "/contact.html",
       "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/company",
       "permanent": true
     }
   ]
