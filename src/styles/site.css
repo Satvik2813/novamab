@@ -194,7 +194,7 @@ details li + li { margin-top: .25rem; }
 .team-grid { margin-top: 2rem; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.2rem; }
 .person { display: grid; grid-template-columns: minmax(108px,33%) minmax(0,1fr); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .person img { width: 100%; height: 100%; object-fit: cover; object-position: center 24%; background: var(--wash); }
-.person .person-vijay, .person .person-venkat { object-fit: contain; }
+.person .person-vijay { object-fit: contain; }
 .person-copy { padding: clamp(1rem,2.3vw,1.6rem); }
 .role { color: var(--teal); font-size: .88rem; font-weight: 800; margin-bottom: .5rem; }
 .person-copy h3 + p { color: var(--text); margin-top: .7rem; }
