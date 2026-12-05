@@ -193,7 +193,7 @@ details ul { color: var(--text); padding-left: 1.3rem; margin-top: 0; }
 details li + li { margin-top: .25rem; }
 .team-grid { margin-top: 2rem; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.2rem; }
 .person { display: grid; grid-template-columns: minmax(108px,33%) minmax(0,1fr); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-.person img { width: 100%; height: 100%; object-fit: cover; object-position: center 24%; background: var(--wash); }
+.person img { width: 100%; height: auto; aspect-ratio: 4 / 5; align-self: start; object-fit: cover; background: var(--wash); }
 .person-copy { padding: clamp(1rem,2.3vw,1.6rem); }
 .role { color: var(--teal); font-size: .88rem; font-weight: 800; margin-bottom: .5rem; }
 .person-copy h3 + p { color: var(--text); margin-top: .7rem; }
@@ -224,7 +224,7 @@ details li + li { margin-top: .25rem; }
   .hero-copy { max-width: 67%; }
   .home-hero::before { background: linear-gradient(90deg,#09293ffb 10%,#0a2d44f7 43%,#0b354bd6 63%,#10364913 100%); }
   .person { grid-template-columns: 1fr; }
-  .person img { aspect-ratio: 1.55; height: auto; }
+  .person img { aspect-ratio: 31 / 20; }
 }
 @media (max-width: 920px) {
   .shell { width: calc(100% - 44px); }
