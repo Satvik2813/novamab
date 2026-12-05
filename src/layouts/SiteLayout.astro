@@ -1,5 +1,6 @@
 ---
 import "../styles/site.css";
+import { companyName, generalEmail } from "../data/company";
 
 interface Props {
   title: string;
@@ -16,8 +17,6 @@ const navigation = [
   { href: "/partnerships", label: "Partnerships" },
   { href: "/contact", label: "Contact us" },
 ];
-const company = "Nova mAb Biosciences Private Limited";
-const email = "mukesh.gandhari@novamabbio.com";
 ---
 <!doctype html>
 <html lang="en">
@@ -54,7 +53,7 @@ const email = "mukesh.gandhari@novamabbio.com";
             <a class="brand" href="/" aria-label="Nova mAb Biosciences home">
               <img src="/assets/nova-mab-logo.webp" width="600" height="189" alt="">
             </a>
-            <p>{company}</p>
+            <p>{companyName}</p>
           </div>
           <nav class="footer-nav" aria-label="Footer navigation">
             {navigation.map(({ href, label }) => (
@@ -63,11 +62,12 @@ const email = "mukesh.gandhari@novamabbio.com";
           </nav>
           <div class="footer-contact">
             <strong>General enquiries</strong>
-            <a href={`mailto:${email}`}>{email}</a>
+            <a href={`mailto:${generalEmail}`}>{generalEmail}</a>
+            <a href="/contact#locations">Laboratory and registered office</a>
           </div>
         </div>
         <div class="footer-bottom">
-          <small>© 2026 {company}</small>
+          <small>© 2026 {companyName}</small>
           <a href="#main">Back to top</a>
         </div>
       </div>

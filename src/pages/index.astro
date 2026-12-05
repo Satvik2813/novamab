@@ -1,38 +1,77 @@
 ---
 import SiteLayout from "../layouts/SiteLayout.astro";
 import CallToAction from "../components/CallToAction.astro";
+import { ihcMarkers, markerImage } from "../data/ihc";
+
+const previewMarkers = ihcMarkers.filter(({ id }) => id === "desmin" || id === "er" || id === "ck20");
+const differentiators = [
+  { title: "Antibody discovery in India", body: "We’re building our own discovery and recombinant engineering capabilities, with an integrated path through production and purification.", href: "/technology", link: "See the platform" },
+  { title: "Development for tissue-based diagnostics", body: "We characterize antibody binding and evaluate IHC performance on human tissue samples for the intended application.", href: "/diagnostics#proof-of-concept", link: "Review the proof of concept" },
+  { title: "Accessible diagnostic reagents", body: "We aim to develop reliable, affordable Indian alternatives for pathology labs and diagnostic networks in India and internationally.", href: "/company#founding-story", link: "Read our founding story" },
+];
 ---
-<SiteLayout title="Nova mAb Biosciences | Antibodies for Cancer Diagnostics" description="Nova mAb Biosciences develops recombinant monoclonal antibodies and cancer diagnostic solutions for India and global markets." currentPage="/">
+<SiteLayout title="Nova mAb Biosciences | Antibodies for Cancer Diagnostics" description="Nova mAb Biosciences is building an Indian recombinant antibody platform for cancer diagnostics, including proof-of-concept IHC work on six markers." currentPage="/">
   <section class="home-hero">
-      <div class="shell hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Nova mAb Biosciences</p>
-          <h1>Advancing cancer diagnostics through <em>antibody innovation.</em></h1>
-          <p>We’re developing high-quality recombinant monoclonal antibodies and next-generation diagnostic solutions to make advanced cancer diagnostics more accessible in India and across global markets.</p>
-          <div class="actions"><a class="button button-mint" href="/technology">Explore our technology</a><a class="button button-outline" href="/partnerships">Partner with us</a></div>
+    <div class="shell hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Nova mAb Biosciences</p>
+        <h1>Innovating antibodies. <em>Advancing diagnostics.</em></h1>
+        <p>We’re developing recombinant monoclonal antibodies in India to make high-quality cancer diagnostics and immunohistochemistry solutions more accessible.</p>
+        <div class="actions">
+          <a class="button button-nav" href="/diagnostics#proof-of-concept">Explore the IHC evidence</a>
+          <a class="button button-outline" href="/technology">View our technology</a>
         </div>
-        <figure class="hero-art">
-          <img src="/assets/recombinant-antibody.webp" width="920" height="920" alt="Molecular illustration of a Y-shaped recombinant monoclonal antibody" fetchpriority="high">
-          <figcaption>Recombinant monoclonal antibody illustration</figcaption>
-        </figure>
       </div>
-    </section>
-    <section class="section" id="about"><div class="shell intro">
-      <div><p class="eyebrow">Our purpose</p><h2>Building diagnostic antibody technology in India</h2></div>
-      <div><p class="intro-tagline">Innovative antibodies. Accurate diagnostics. Better healthcare.</p><p>Nova mAb Biosciences is an emerging biotechnology company focused on reliable, affordable antibody-based products for cancer detection and tissue-based diagnostics.</p><a class="text-link" href="/company">About Nova mAb</a></div>
-    </div></section>
-    <section class="section surface" id="focus"><div class="shell">
-      <div class="section-heading"><h2>Explore our work</h2><p>From antibody discovery to diagnostic application and validation.</p></div>
-      <div class="editorial-grid">
-        <article class="editorial-card" id="technology"><img loading="lazy" src="/assets/antibody-research.webp" width="720" height="405" alt="Colorized molecular illustration of an antibody"><div><h3>Technology platform</h3><p>Discovery, engineering, production and diagnostic validation in one development platform.</p><a class="text-link" href="/technology">Explore the platform</a></div></article>
-        <article class="editorial-card"><img loading="lazy" src="/assets/tissue-staining.webp" width="920" height="518" alt="Microscopic view of stained tissue"><div><h3>Diagnostic focus</h3><p>Recombinant monoclonal antibodies for cancer biomarkers, immunohistochemistry and pathology.</p><a class="text-link" href="/diagnostics">Explore our focus areas</a></div></article>
-        <article class="editorial-card"><img loading="lazy" src="/assets/pathology-lab.webp" width="600" height="397" alt="Pathology laboratory staff working at a microscope"><div><h3>Research partnerships</h3><p>Collaboration with research institutions, healthcare teams and biotechnology companies.</p><a class="text-link" href="/partnerships">Explore collaboration</a></div></article>
+      <figure class="hero-art">
+        <img src="/assets/recombinant-antibody.webp" width="920" height="920" alt="Molecular illustration of a Y-shaped recombinant monoclonal antibody" fetchpriority="high">
+        <figcaption>Recombinant monoclonal antibody illustration</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section evidence-feature" id="focus" aria-labelledby="evidence-title">
+    <div class="shell evidence-feature-inner">
+      <div class="evidence-heading">
+        <p class="eyebrow">Research evidence</p>
+        <h2 id="evidence-title">IHC proof of concept across six markers</h2>
+        <p>Initial feasibility work on human tissue samples spans markers used in breast cancer, soft tissue tumours and epithelial-origin malignancies.</p>
+        <a class="button button-mint" href="/diagnostics#proof-of-concept">View the six markers</a>
       </div>
-    </div></section>
-    <section class="section" id="team"><div class="shell intro">
-      <div><p class="eyebrow">Leadership</p><h2>Scientific and business leadership</h2></div>
-      <div><p>Our leadership team brings together scientific expertise, biotechnology experience, strategic vision and business leadership to advance Nova mAb’s mission of developing indigenous diagnostic antibody technologies.</p><a class="text-link" href="/leadership">Meet our leadership</a></div>
-    </div></section>
-    <div id="contact"></div>
-  <CallToAction title="Get in touch with Nova mAb" description="For research collaborations, diagnostic development partnerships and general enquiries." href="/contact" label="Contact us" />
+      <div class="evidence-preview">
+        {previewMarkers.map((marker) => (
+          <figure>
+            <img loading="lazy" src={markerImage(marker.id)} width={marker.width} height={marker.height} alt={`Proof-of-concept staining image for ${marker.name}`}>
+            <figcaption>{marker.symbol}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="why-title">
+    <div class="shell">
+      <div class="section-heading">
+        <p class="eyebrow">Why Nova mAb</p>
+        <h2 id="why-title">Building diagnostic antibody technology in India</h2>
+      </div>
+      <div class="differentiator-grid" id="technology">
+        {differentiators.map((item) => (
+          <article class="purpose">
+            <h3>{item.title}</h3>
+            <p>{item.body}</p>
+            <a class="text-link" href={item.href}>{item.link}</a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface" id="team" aria-labelledby="team-title">
+    <div class="shell intro">
+      <div><p class="eyebrow">Leadership</p><h2 id="team-title">Scientific and business leadership</h2></div>
+      <div><p>Our team combines biotechnology and oncology research with experience in strategy, operations and partnerships.</p><a class="text-link" href="/leadership">Meet our leadership</a></div>
+    </div>
+  </section>
+  <div id="contact"></div>
+  <CallToAction title="Partner with Nova mAb" description="We welcome research, diagnostic development and distribution enquiries." href="/partnerships" label="Explore partnerships" />
 </SiteLayout>

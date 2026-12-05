@@ -17,8 +17,13 @@ import CallToAction from "../components/CallToAction.astro";
           </div>
         </div>
         <div class="platform-grid">
-          <div class="platform-image">
-            <img loading="lazy" src="/assets/antibody-research.webp" width="720" height="405" alt="Colorized molecular illustration of an antibody">
+          <div class="platform-summary">
+            <p class="eyebrow">Integrated development</p>
+            <h3>From discovery to delivery</h3>
+            <ol aria-label="Antibody development stages">
+              <li>Discover</li><li>Engineer</li><li>Produce</li><li>Validate</li>
+            </ol>
+            <a class="text-link" href="/diagnostics#proof-of-concept">See IHC proof of concept</a>
           </div>
           <div class="stages">
             <details open>
@@ -61,5 +66,22 @@ import CallToAction from "../components/CallToAction.astro";
         </div>
       </div>
     </section>
+
+  <section class="section surface" id="quality" aria-labelledby="quality-title">
+    <div class="shell quality-grid">
+      <div>
+        <p class="eyebrow">Quality philosophy</p>
+        <h2 id="quality-title">Quality, consistency, reliability and innovation</h2>
+        <p class="body-copy">Our goal is to develop reliable diagnostic antibodies that meet the scientific and operational needs of pathology and diagnostic laboratories.</p>
+      </div>
+      <ul class="quality-list">
+        <li>Antibody specificity and binding performance</li>
+        <li>Reproducibility and consistency</li>
+        <li>Analytical characterization</li>
+        <li>Tissue-based diagnostic validation</li>
+        <li>Continuous development and optimization</li>
+      </ul>
+    </div>
+  </section>
   <CallToAction title="Explore diagnostic applications" description="See where Nova mAb’s antibody development work is focused." href="/diagnostics" label="View diagnostic focus" />
 </SiteLayout>
