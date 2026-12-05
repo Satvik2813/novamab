@@ -2,5 +2,43 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "astro",
   "outputDirectory": "dist",
-  "buildCommand": "npm run build"
+  "buildCommand": "npm run build",
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/company.html",
+      "destination": "/about-us",
+      "permanent": true
+    },
+    {
+      "source": "/technology.html",
+      "destination": "/technology",
+      "permanent": true
+    },
+    {
+      "source": "/diagnostics.html",
+      "destination": "/diagnostics",
+      "permanent": true
+    },
+    {
+      "source": "/leadership.html",
+      "destination": "/leadership",
+      "permanent": true
+    },
+    {
+      "source": "/partnerships.html",
+      "destination": "/partnerships",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    }
+  ]
 }

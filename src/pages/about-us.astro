@@ -3,7 +3,7 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 import PageMasthead from "../components/PageMasthead.astro";
 import CallToAction from "../components/CallToAction.astro";
 ---
-<SiteLayout title="Our company | Nova mAb Biosciences" description="Learn about Nova mAb Biosciences, its focus on cancer diagnostics and its vision and mission." currentPage="company.html">
+<SiteLayout title="Our company | Nova mAb Biosciences" description="Learn about Nova mAb Biosciences, its focus on cancer diagnostics and its vision and mission." currentPage="/about-us">
   <PageMasthead title="Our company" description="Nova mAb Biosciences Private Limited is an Indian biotechnology company developing recombinant monoclonal antibodies for cancer diagnostics." />
   <section class="section" id="about" aria-labelledby="about-title">
       <div class="shell">
@@ -18,7 +18,7 @@ import CallToAction from "../components/CallToAction.astro";
             <p>By building an integrated antibody development and manufacturing platform in India, we aim to reduce dependence on imported diagnostic antibodies and meet the needs of Indian and international healthcare markets. We believe that access to quality diagnostic reagents supports accurate disease identification, informed clinical decisions and better patient outcomes.</p>
           </div>
         </div>
-        <div class="company-photo"><img loading="lazy" src="assets/biomanufacturing.webp" width="1920" height="960" alt="Illustrative view of biomanufacturing equipment"></div>
+        <div class="company-photo"><img loading="lazy" src="/assets/biomanufacturing.webp" width="1920" height="960" alt="Illustrative view of biomanufacturing equipment"></div>
         <div class="purpose-grid" id="vision-mission">
           <article class="purpose">
             <h3>Our vision</h3>
@@ -31,5 +31,5 @@ import CallToAction from "../components/CallToAction.astro";
         </div>
       </div>
     </section>
-  <CallToAction title="Meet our leadership" description="Get to know the team guiding Nova mAb’s science, strategy and operations." href="leadership.html" label="View leadership" />
+  <CallToAction title="Meet our leadership" description="Get to know the team guiding Nova mAb’s science, strategy and operations." href="/leadership" label="View leadership" />
 </SiteLayout>
