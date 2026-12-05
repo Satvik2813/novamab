@@ -23,4 +23,4 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-matchMedia("(max-width: 840px)").addEventListener("change", closeMenu);
+matchMedia("(max-width: 920px)").addEventListener("change", closeMenu);
