@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nova mAb Biosciences | Antibodies for Cancer Diagnostics</title>
   <meta name="description" content="Nova mAb Biosciences develops recombinant monoclonal antibodies and cancer diagnostic solutions for India and global markets.">
-  <meta name="theme-color" content="#f3f8f8">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/nova-mab-icon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
@@ -20,9 +20,9 @@
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
       <nav class="nav" id="navigation" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#technology">Technology</a>
+        <a href="#about">About us</a>
         <a href="#focus">Focus areas</a>
+        <a href="#technology">Technology</a>
         <a href="#team">Team</a>
         <a class="button contact-button" href="#contact">Contact us</a>
       </nav>
@@ -31,23 +31,26 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="shell hero-grid">
+      <picture class="hero-media">
+        <source media="(max-width: 840px)" srcset="assets/biomanufacturing-mobile.webp">
+        <img src="assets/biomanufacturing.webp" width="1920" height="960" fetchpriority="high" alt="">
+      </picture>
+      <div class="shell hero-inner">
         <div class="hero-content">
           <p class="eyebrow">Nova mAb Biosciences Private Limited</p>
-          <h1 id="hero-title">Advancing cancer diagnostics <em>through innovation.</em></h1>
-          <p class="hero-tagline">Innovative antibodies. Accurate diagnostics. Better healthcare.</p>
+          <h1 id="hero-title">Advancing cancer diagnostics through innovation.</h1>
           <p class="hero-description">We’re developing high-quality recombinant monoclonal antibodies and next-generation diagnostic solutions to make advanced cancer diagnostics more accessible in India and across global markets.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#technology">Explore our technology</a>
             <a class="button button-outline" href="#contact">Get in touch</a>
           </div>
         </div>
-        <figure class="hero-figure">
-          <img src="assets/recombinant-antibody.webp" width="920" height="920" fetchpriority="high" alt="Molecular illustration of a Y-shaped antibody">
-          <figcaption>Recombinant monoclonal antibody illustration</figcaption>
-        </figure>
       </div>
     </section>
+
+    <div class="brand-statement">
+      <p class="shell">Innovative antibodies. <span>Accurate diagnostics.</span> Better healthcare.</p>
+    </div>
 
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="shell">
@@ -75,6 +78,43 @@
       </div>
     </section>
 
+    <section class="section focus-section" id="focus" aria-labelledby="focus-title">
+      <div class="shell">
+        <h2 id="focus-title">Our focus areas</h2>
+        <div class="focus-grid">
+          <article class="focus-card focus-feature">
+            <img loading="lazy" src="assets/recombinant-antibody.webp" width="920" height="920" alt="Molecular illustration of a Y-shaped recombinant antibody">
+            <div class="focus-copy">
+              <h3>Recombinant monoclonal antibodies</h3>
+              <p>Development of high-specificity recombinant monoclonal antibodies targeting clinically relevant human proteins and cancer biomarkers.</p>
+            </div>
+          </article>
+          <article class="focus-card">
+            <img loading="lazy" src="assets/tissue-staining.webp" width="920" height="518" alt="Microscopic image of stained tissue">
+            <div class="focus-copy">
+              <h3>Cancer diagnostic antibodies</h3>
+              <p>Development of diagnostic antibodies for cancer biomarker detection and tissue-based pathological applications.</p>
+            </div>
+          </article>
+          <article class="focus-card">
+            <img class="ihc" loading="lazy" src="assets/ihc-comparison.webp" width="920" height="707" alt="Immunohistochemistry comparison showing negative and positive ER and PR staining">
+            <div class="focus-copy">
+              <h3>Immunohistochemistry solutions</h3>
+              <p>Development and validation of primary antibodies and diagnostic IHC solutions for pathology laboratories and hospitals.</p>
+            </div>
+          </article>
+          <article class="focus-card">
+            <img loading="lazy" src="assets/pathology-lab.webp" width="600" height="397" alt="Pathology laboratory staff working with a microscope and tissue images">
+            <div class="focus-copy">
+              <h3>Research &amp; development partnerships</h3>
+              <p>Collaborations with academic institutions, hospitals, diagnostic laboratories and biotechnology companies for antibody discovery and development.</p>
+              <a class="text-link" href="#contact">Discuss a partnership</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section technology" id="technology" aria-labelledby="technology-title">
       <div class="shell">
         <div class="intro-grid">
@@ -88,7 +128,7 @@
         </div>
         <div class="platform-grid">
           <div class="platform-image">
-            <img loading="lazy" src="assets/biomanufacturing.webp" width="920" height="460" alt="Biomanufacturing equipment with a laboratory worker">
+            <img loading="lazy" src="assets/antibody-research.webp" width="720" height="405" alt="Colorized molecular illustration of an antibody">
           </div>
           <div class="stages">
             <details open>
@@ -128,42 +168,6 @@
               </ul>
             </details>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="focus" aria-labelledby="focus-title">
-      <div class="shell">
-        <h2 id="focus-title">Our focus areas</h2>
-        <div class="focus-grid">
-          <article class="focus-card">
-            <img loading="lazy" src="assets/antibody-research.webp" width="720" height="405" alt="Colorized molecular illustration of an antibody">
-            <div class="focus-copy">
-              <h3>Recombinant monoclonal antibodies</h3>
-              <p>Development of high-specificity recombinant monoclonal antibodies targeting clinically relevant human proteins and cancer biomarkers.</p>
-            </div>
-          </article>
-          <article class="focus-card">
-            <img loading="lazy" src="assets/tissue-staining.webp" width="920" height="518" alt="Microscopic image of stained tissue">
-            <div class="focus-copy">
-              <h3>Cancer diagnostic antibodies</h3>
-              <p>Development of diagnostic antibodies for cancer biomarker detection and tissue-based pathological applications.</p>
-            </div>
-          </article>
-          <article class="focus-card">
-            <img class="ihc" loading="lazy" src="assets/ihc-comparison.webp" width="920" height="707" alt="Immunohistochemistry comparison showing negative and positive ER and PR staining">
-            <div class="focus-copy">
-              <h3>Immunohistochemistry solutions</h3>
-              <p>Development and validation of primary antibodies and diagnostic IHC solutions for pathology laboratories and hospitals.</p>
-            </div>
-          </article>
-          <article class="focus-card">
-            <img loading="lazy" src="assets/pathology-lab.webp" width="600" height="397" alt="Pathology laboratory staff working with a microscope and tissue images">
-            <div class="focus-copy">
-              <h3>Research &amp; development partnerships</h3>
-              <p>Collaborations with academic institutions, hospitals, diagnostic laboratories and biotechnology companies for antibody discovery and development.</p>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -225,11 +229,19 @@
 
   <footer class="footer">
     <div class="shell footer-inner">
-      <a class="brand" href="#top" aria-label="Nova mAb Biosciences home">
-        <img src="assets/nova-mab-logo.webp" width="600" height="189" alt="">
-      </a>
-      <p>Nova mAb Biosciences Private Limited</p>
-      <a href="#top">Back to top</a>
+      <div class="footer-identity">
+        <a class="brand" href="#top" aria-label="Nova mAb Biosciences home">
+          <img src="assets/nova-mab-logo.webp" width="600" height="189" alt="">
+        </a>
+        <p>Nova mAb Biosciences Private Limited</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About us</a>
+        <a href="#focus">Focus areas</a>
+        <a href="#technology">Technology</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact us</a>
+      </nav>
     </div>
   </footer>
 </body>
