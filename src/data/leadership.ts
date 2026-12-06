@@ -1,10 +1,10 @@
 export const leadership = [
   {
     "id": "vijayaraghavan",
-    "name": "T. Vijayaraghavan",
+    "name": "T. Vijayaragavan",
     "role": "Managing Director",
     "image": "vijayaraghavan-portrait",
-    "bio": "Mr. Vijayaraghavan leads Nova mAb’s management and business operations, focusing on organizational growth, strategic partnerships and business development. As Managing Director, he turns the company’s vision into sustainable business opportunities and expands its presence in the biotechnology and diagnostic markets."
+    "bio": "Mr. Vijayaragavan leads Nova mAb’s management and business operations, focusing on organizational growth, strategic partnerships and business development. As Managing Director, he turns the company’s vision into sustainable business opportunities and expands its presence in the biotechnology and diagnostic markets."
   },
   {
     "id": "venkat-reddy",

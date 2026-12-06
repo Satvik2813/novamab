@@ -26,7 +26,7 @@ export const pages = {
   "/leadership": {
     label: "Leadership",
     title: "Scientific and Business Leadership | Nova mAb Biosciences",
-    description: "Meet T. Vijayaraghavan, K. Venkat Reddy, Dr. Mukesh Gandhari and Dr. P. Srinivas Reddy, the team guiding Nova mAb’s research, strategy and operations.",
+    description: "Meet T. Vijayaragavan, K. Venkat Reddy, Dr. Mukesh Gandhari and Dr. P. Srinivas Reddy, the team guiding Nova mAb’s research, strategy and operations.",
     preview: "brand",
   },
   "/partnerships": {
