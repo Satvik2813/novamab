@@ -1,9 +1,10 @@
 ---
+import ResponsiveImage from "../components/ResponsiveImage.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import PageMasthead from "../components/PageMasthead.astro";
 import CallToAction from "../components/CallToAction.astro";
 ---
-<SiteLayout title="Our company | Nova mAb Biosciences" description="Learn about Nova mAb Biosciences, its focus on cancer diagnostics and its vision and mission." currentPage="/company">
+<SiteLayout currentPage="/company">
   <PageMasthead title="Our company" description="Nova mAb Biosciences Private Limited is an Indian biotechnology company developing recombinant monoclonal antibodies for cancer diagnostics." />
   <section class="section" id="about" aria-labelledby="about-title">
       <div class="shell">
@@ -18,7 +19,7 @@ import CallToAction from "../components/CallToAction.astro";
             <p>By building an integrated antibody development and manufacturing platform in India, we aim to reduce dependence on imported diagnostic antibodies and meet the needs of Indian and international healthcare markets. We believe that access to quality diagnostic reagents supports accurate disease identification, informed clinical decisions and better patient outcomes.</p>
           </div>
         </div>
-        <div class="company-photo"><img loading="lazy" src="/assets/biomanufacturing.webp" width="1920" height="960" alt="Illustrative view of biomanufacturing equipment"></div>
+        <div class="company-photo"><ResponsiveImage widths={[720, 1280]} sizes="(max-width: 1392px) 92vw, 1280px" loading="lazy" src="/assets/biomanufacturing.webp" alt="Illustrative view of biomanufacturing equipment" /></div>
         <div class="purpose-grid" id="vision-mission">
           <article class="purpose">
             <h3>Our vision</h3>

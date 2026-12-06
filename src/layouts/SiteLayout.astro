@@ -2,13 +2,22 @@
 import "../styles/site.css";
 import { companyName, generalEmail } from "../data/company";
 
-interface Props {
-  title: string;
-  description: string;
-  currentPage: string;
-}
+import bodyFont from "../assets/fonts/dm-sans-latin.woff2?url";
+import headingFont from "../assets/fonts/manrope-latin.woff2?url";
+import ResponsiveImage from "../components/ResponsiveImage.astro";
+import Analytics from "../components/Analytics.astro";
+import { pages, previewAlt, type PagePath } from "../data/pages";
+import { structuredData } from "../data/schema";
 
-const { title, description, currentPage } = Astro.props;
+interface Props { currentPage: PagePath | "/404"; }
+const { currentPage } = Astro.props;
+const missing = currentPage === "/404";
+const page = missing ? { title: "Page not found | Nova mAb Biosciences", description: "Find your way back to Nova mAb Biosciences.", preview: "brand" as const } : pages[currentPage];
+const { title, description } = page;
+const canonical = new URL(currentPage, Astro.site);
+const socialImage = new URL("/assets/social/" + page.preview + ".jpg", Astro.site);
+const schema = missing ? null : structuredData(currentPage, Astro.site!);
+const noindex = missing || import.meta.env.IS_PREVIEW_DEPLOYMENT;
 const navigation = [
   { href: "/company", label: "Company" },
   { href: "/technology", label: "Technology" },
@@ -23,8 +32,30 @@ const navigation = [
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href={headingFont} as="font" type="font/woff2" crossorigin="anonymous">
     <meta name="theme-color" content="#0c2c40">
     <meta name="description" content={description}>
+    {noindex && <meta name="robots" content="noindex, follow">}
+    {!missing && <link rel="canonical" href={canonical}>}
+    {import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION && <meta name="google-site-verification" content={import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION}>}
+    {import.meta.env.PUBLIC_BING_SITE_VERIFICATION && <meta name="msvalidate.01" content={import.meta.env.PUBLIC_BING_SITE_VERIFICATION}>}
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nova mAb Biosciences">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content={canonical.href}>
+    <meta property="og:image" content={socialImage.href}>
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content={previewAlt[page.preview]}>
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content={title}>
+    <meta name="twitter:description" content={description}>
+    <meta name="twitter:image" content={socialImage.href}>
+    <meta name="twitter:image:alt" content={previewAlt[page.preview]}>
+    {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, "\\u003c")} />}
+    {!noindex && <Analytics />}
     <meta property="og:title" content={title}>
     <meta property="og:description" content={description}>
     <title>{title}</title>
@@ -35,7 +66,7 @@ const navigation = [
     <header class="header">
       <div class="shell header-inner">
         <a class="brand" href="/" aria-label="Nova mAb Biosciences home">
-          <img src="/assets/nova-mab-logo.webp" width="600" height="189" alt="">
+          <ResponsiveImage src="/assets/nova-mab-logo.webp" widths={[176, 352]} sizes="162px" alt="" />
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
         <nav class="nav" id="navigation" aria-label="Main navigation">
@@ -44,37 +75,9 @@ const navigation = [
           ))}
         </nav>
       </div>
-    </header>
-    <main id="main" tabindex="-1"><slot /></main>
-    <footer class="footer">
-      <div class="shell">
-        <div class="footer-top">
-          <div class="footer-identity">
-            <a class="brand" href="/" aria-label="Nova mAb Biosciences home">
-              <img src="/assets/nova-mab-logo.webp" width="600" height="189" alt="">
-            </a>
-            <p>{companyName}</p>
-          </div>
-          <nav class="footer-nav" aria-label="Footer navigation">
-            {navigation.map(({ href, label }) => (
-              <a href={href} aria-current={href === currentPage ? "page" : undefined}>{label}</a>
-            ))}
-          </nav>
-          <div class="footer-contact">
-            <strong>General enquiries</strong>
-            <a href={`mailto:${generalEmail}`}>{generalEmail}</a>
-            <a href="/contact#locations">Laboratory and registered office</a>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <small>© 2026 {companyName}</small>
-          <a href="#main">Back to top</a>
-        </div>
-      </div>
-    </footer>
-    <script>
-      const menuButton = document.querySelector<HTMLButtonElement>(".menu-toggle");
-      const navigation = document.querySelector<HTMLElement>("#navigation");
+    <script is:inline>
+      const menuButton = document.querySelector(".menu-toggle");
+      const navigation = document.querySelector("#navigation");
 
       if (menuButton && navigation) {
         document.documentElement.classList.add("has-menu");
@@ -100,5 +103,33 @@ const navigation = [
         matchMedia("(max-width: 920px)").addEventListener("change", closeMenu);
       }
     </script>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <footer class="footer">
+      <div class="shell">
+        <div class="footer-top">
+          <div class="footer-identity">
+            <a class="brand" href="/" aria-label="Nova mAb Biosciences home">
+              <ResponsiveImage src="/assets/nova-mab-logo.webp" widths={[176, 352]} sizes="140px" loading="lazy" alt="" />
+            </a>
+            <p>{companyName}</p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            {navigation.map(({ href, label }) => (
+              <a href={href} aria-current={href === currentPage ? "page" : undefined}>{label}</a>
+            ))}
+          </nav>
+          <div class="footer-contact">
+            <strong>General enquiries</strong>
+            <a href={`mailto:${generalEmail}`}>{generalEmail}</a>
+            <a href="/contact#locations">Laboratory and registered office</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <small>© 2026 {companyName}</small>
+          <a href="#main">Back to top</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

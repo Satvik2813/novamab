@@ -1,0 +1,32 @@
+---
+const id = import.meta.env.PUBLIC_GA4_ID;
+---
+{id && /^G-[A-Z0-9]+$/.test(id) && (
+  <script is:inline define:vars={{ id, origin: Astro.site!.origin }}>
+    if (location.origin === origin) {
+      let loaded = false;
+      const update = (allowed) => {
+        const granted = allowed === true && navigator.globalPrivacyControl !== true && navigator.doNotTrack !== "1";
+        window["ga-disable-" + id] = !granted;
+        if (!granted && !loaded) return;
+        window.dataLayer ||= [];
+        function gtag() { window.dataLayer.push(arguments); }
+        gtag("consent", loaded ? "update" : "default", {
+          analytics_storage: granted ? "granted" : "denied",
+          ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied"
+        });
+        if (loaded || !granted) return;
+        loaded = true;
+        gtag("js", new Date());
+        gtag("config", id, { allow_google_signals: false, allow_ad_personalization_signals: false,
+          page_location: location.origin + location.pathname, page_referrer: "" });
+        const tag = document.createElement("script");
+        tag.async = true;
+        tag.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+        document.head.append(tag);
+      };
+      window.addEventListener("nova:analytics-consent", event => update(event.detail));
+      update(window.novaAnalyticsConsent);
+    }
+  </script>
+)}

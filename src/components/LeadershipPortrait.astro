@@ -1,12 +1,19 @@
 ---
+import { responsiveImage } from "../data/images";
 interface Props {
   image: string;
   name: string;
+  priority?: boolean;
 }
 
-const { image, name } = Astro.props;
+const { image, name, priority = false } = Astro.props;
+const src = '/assets/' + image;
+const [tall, wide] = await Promise.all([
+  responsiveImage(src + '-tall.webp', [320, 480]),
+  responsiveImage(src + '.webp', [480, 800]),
+]);
 ---
 <picture>
-  <source media="(width > 78em)" srcset={`/assets/${image}-tall.webp`} width="640" height="968" />
-  <img src={`/assets/${image}.webp`} width="1240" height="800" loading="lazy" alt={name} />
+  <source media="(width > 78em)" {...tall} sizes="210px" />
+  <img src={`/assets/${image}.webp`} {...wide} sizes="(max-width: 520px) 91vw, 46vw" loading={priority ? "eager" : "lazy"} fetchpriority={priority ? "high" : undefined} alt={name} />
 </picture>

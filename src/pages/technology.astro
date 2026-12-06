@@ -1,9 +1,10 @@
 ---
+import ResponsiveImage from "../components/ResponsiveImage.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import PageMasthead from "../components/PageMasthead.astro";
 import CallToAction from "../components/CallToAction.astro";
 ---
-<SiteLayout title="Technology platform | Nova mAb Biosciences" description="Explore Nova mAb’s recombinant monoclonal antibody discovery, engineering, production and diagnostic validation platform." currentPage="/technology">
+<SiteLayout currentPage="/technology">
   <PageMasthead title="Technology platform" description="An integrated approach to developing recombinant monoclonal antibodies for tissue-based diagnostics." label="Research and development" image="/assets/antibody-research.webp" caption="Molecular antibody illustration" />
   <section class="section" id="technology" aria-labelledby="technology-title">
       <div class="shell">
@@ -75,7 +76,7 @@ import CallToAction from "../components/CallToAction.astro";
       </div>
       <figure>
         <a href="/assets/platform-illustration.webp" aria-label="Open the full antibody discovery illustration">
-          <img src="/assets/platform-illustration.webp" width="1500" height="1033" loading="lazy" alt="Two illustrative approaches to single B-cell antibody discovery">
+          <ResponsiveImage widths={[480, 880]} sizes="(max-width: 960px) 93vw, 880px" src="/assets/platform-illustration.webp" loading="lazy" alt="Two illustrative approaches to single B-cell antibody discovery" />
         </a>
         <figcaption>Single B-cell discovery approaches illustrated in the company deck.</figcaption>
       </figure>

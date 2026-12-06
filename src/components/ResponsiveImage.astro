@@ -1,0 +1,13 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { responsiveImage } from "../data/images";
+interface Props extends HTMLAttributes<"img"> {
+  src: string;
+  alt: string;
+  widths: number[];
+  sizes: string;
+}
+const { src, widths, ...attributes } = Astro.props;
+const image = await responsiveImage(src, widths);
+---
+<img src={src} {...image} {...attributes} />

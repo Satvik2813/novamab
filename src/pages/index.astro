@@ -1,8 +1,11 @@
 ---
+import ResponsiveImage from "../components/ResponsiveImage.astro";
+import { responsiveImage } from "../data/images";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import CallToAction from "../components/CallToAction.astro";
 import { ihcMarkers, markerImage } from "../data/ihc";
 
+const mobileHero = await responsiveImage("/assets/biomanufacturing-mobile.webp", [480]);
 const previewMarkers = ihcMarkers.filter(({ id }) => id === "desmin" || id === "er" || id === "ck20");
 const focusAreas = [
   {
@@ -31,11 +34,11 @@ const focusAreas = [
   },
 ];
 ---
-<SiteLayout title="Nova mAb Biosciences | Antibodies for Cancer Diagnostics" description="Nova mAb Biosciences is building an Indian recombinant antibody platform for cancer diagnostics, including proof-of-concept IHC work on six markers." currentPage="/">
+<SiteLayout currentPage="/">
   <section class="home-hero">
     <picture class="hero-photo">
-      <source media="(max-width: 760px)" srcset="/assets/biomanufacturing-mobile.webp">
-      <img src="/assets/biomanufacturing.webp" width="1920" height="960" alt="" fetchpriority="high">
+      <source media="(max-width: 760px)" {...mobileHero} sizes="100vw">
+      <ResponsiveImage widths={[720, 1280]} sizes="100vw" src="/assets/biomanufacturing.webp" alt="" fetchpriority="high" />
     </picture>
     <div class="shell hero-inner">
       <div class="hero-copy">
@@ -60,7 +63,7 @@ const focusAreas = [
       <div class="work-grid">
         {focusAreas.map((area) => (
           <article class="work-card">
-            <img loading="lazy" src={area.image} alt={area.alt}>
+            <ResponsiveImage widths={[420, 640]} sizes="(max-width: 520px) 90vw, (max-width: 760px) 46vw, (max-width: 1360px) 31vw, 412px" loading="lazy" src={area.image} alt={area.alt} />
             <div>
               <h3>{area.title}</h3>
               <p>{area.body}</p>
@@ -83,7 +86,7 @@ const focusAreas = [
       <div class="evidence-preview">
         {previewMarkers.map((marker) => (
           <figure>
-            <img loading="lazy" src={markerImage(marker.id)} width={marker.width} height={marker.height} alt={`Proof-of-concept staining image for ${marker.name}`}>
+            <ResponsiveImage widths={[180, 400, 640]} sizes="(max-width: 760px) 29vw, 220px" loading="lazy" src={markerImage(marker.id)} alt={`Proof-of-concept staining image for ${marker.name}`} />
             <figcaption>{marker.symbol}</figcaption>
           </figure>
         ))}

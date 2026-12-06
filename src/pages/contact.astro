@@ -3,7 +3,7 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 import PageMasthead from "../components/PageMasthead.astro";
 import { businessEmail, companyName, directionsLink, generalEmail, locations, scientificEmail } from "../data/company";
 ---
-<SiteLayout title="Contact Us | Nova mAb Biosciences" description="Contact Nova mAb Biosciences for general enquiries, research collaborations and business opportunities. Find our laboratory and registered office in Hyderabad." currentPage="/contact">
+<SiteLayout currentPage="/contact">
   <PageMasthead title="Contact Us" description="Get in touch for general enquiries, research collaborations, diagnostic development or distribution opportunities." />
   <section class="section" aria-labelledby="enquiries-title">
     <div class="shell enquiry-layout">
@@ -17,7 +17,7 @@ import { businessEmail, companyName, directionsLink, generalEmail, locations, sc
         <h2 id="enquiries-title">Partnership enquiries</h2>
         <article class="enquiry-topic" id="research-enquiries">
           <h3>Research collaborations</h3>
-          <p>For scientific enquiries about antibody discovery and development, contact Dr. Mukesh Gandhari.</p>
+          <p>For scientific enquiries about antibody discovery and development, contact <a class="context-link" href="/leadership#mukesh-gandhari">Dr. Mukesh Gandhari</a>.</p>
           <a class="text-link" href={`mailto:${scientificEmail}?subject=Research%20collaboration`}>{scientificEmail}</a>
         </article>
         <article class="enquiry-topic" id="diagnostic-enquiries">
@@ -41,7 +41,7 @@ import { businessEmail, companyName, directionsLink, generalEmail, locations, sc
           <article class="location-card">
             <h3>{location.name}</h3>
             <address>{location.lines.map((line) => <span>{line}</span>)}</address>
-            <a class="text-link" href={location.mapUrl ?? directionsLink(location.lines)} aria-label={`Find the ${location.name.toLowerCase()} address on Google Maps`}>Find on Google Maps</a>
+            <a class="text-link" href={location.mapUrl ?? directionsLink(location.lines)} aria-label={`Find on Google Maps: ${location.name.toLowerCase()}`}>Find on Google Maps</a>
           </article>
         ))}
       </div>

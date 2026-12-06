@@ -1,4 +1,17 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/dm-sans-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../assets/fonts/manrope-latin.woff2") format("woff2");
+}
 
 :root {
   color-scheme: light;
@@ -30,7 +43,7 @@ button { font: inherit; }
 .header { position: sticky; top: 0; z-index: 5; border-bottom: 1px solid #dfe9eb; background: white; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; min-height: 84px; }
 .brand { display: inline-flex; flex: none; }
-.brand img { width: 162px; }
+.brand img { width: 162px; aspect-ratio: 600 / 189; }
 .nav { display: flex; align-items: center; gap: clamp(.75rem, 2.35vw, 2.2rem); font-size: .96rem; font-weight: 700; }
 .nav a { text-decoration: none; }
 .nav a:not(.button) { padding-block: .42rem; border-bottom: 2px solid transparent; }
@@ -223,7 +236,7 @@ details li + li { margin-top: .25rem; }
 @media (max-width: 78em) {
   .team-grid { grid-auto-rows: auto; }
   .person { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
-  .person img { position: static; height: auto; }
+  .person img { position: static; height: auto; aspect-ratio: 31 / 20; }
 }
 @media (max-width: 1050px) {
   .shell { width: calc(100% - 72px); }
@@ -319,3 +332,6 @@ details li + li { margin-top: .25rem; }
 @media (max-width: 520px) {
   .differentiator-grid, .partner-grid, .marker-grid, .company-commitments, .location-grid { grid-template-columns: 1fr; }
 }
+
+.context-link { color: inherit; text-decoration: none; }
+.context-link:hover, .context-link:focus-visible { text-decoration: underline; }

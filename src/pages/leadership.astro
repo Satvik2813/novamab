@@ -1,9 +1,10 @@
 ---
 import SiteLayout from "../layouts/SiteLayout.astro";
 import PageMasthead from "../components/PageMasthead.astro";
+import { leadership } from "../data/leadership";
 import LeadershipPortrait from "../components/LeadershipPortrait.astro";
 ---
-<SiteLayout title="Leadership | Nova mAb Biosciences" description="Meet Nova mAb Biosciences’ scientific, strategic and business leadership." currentPage="/leadership">
+<SiteLayout currentPage="/leadership">
   <PageMasthead title="Leadership" description="The team guiding Nova mAb’s scientific direction, organizational development and partnerships." />
   <section class="section" id="team" aria-labelledby="team-title">
       <div class="shell">
@@ -12,38 +13,16 @@ import LeadershipPortrait from "../components/LeadershipPortrait.astro";
           <p class="body-copy">Our leadership team brings together scientific expertise, biotechnology experience, strategic vision and business leadership to advance Nova mAb’s mission of developing indigenous diagnostic antibody technologies.</p>
         </div>
         <div class="team-grid">
-          <article class="person">
-            <LeadershipPortrait image="vijayaraghavan-portrait" name="T. Vijayaraghavan" />
-            <div class="person-copy">
-              <p class="role">Managing Director</p>
-              <h3>T. Vijayaraghavan</h3>
-              <p>Mr. Vijayaraghavan leads Nova mAb’s management and business operations, focusing on organizational growth, strategic partnerships and business development. As Managing Director, he turns the company’s vision into sustainable business opportunities and expands its presence in the biotechnology and diagnostic markets.</p>
-            </div>
-          </article>
-          <article class="person">
-            <LeadershipPortrait image="venkat-reddy-portrait" name="K. Venkat Reddy" />
-            <div class="person-copy">
-              <p class="role">Chairman</p>
-              <h3>K. Venkat Reddy</h3>
-              <p>Mr. Reddy provides strategic leadership and guidance, supporting Nova mAb’s long-term vision, institutional development and business growth. As Chairman, he shapes the company’s strategic priorities and its focus on biotechnology innovation and indigenous diagnostic solutions.</p>
-            </div>
-          </article>
-          <article class="person">
-            <LeadershipPortrait image="mukesh-gandhari" name="Dr. Mukesh Gandhari" />
-            <div class="person-copy">
-              <p class="role">Scientific &amp; Technology Leadership</p>
-              <h3>Dr. Mukesh Gandhari</h3>
-              <p>Dr. Gandhari brings over 15 years of experience in biotechnology, oncology research, preclinical drug development and biologics. His work spans cancer biology, molecular oncology, patient-derived cancer models, recombinant antibody development and translational research. At Nova mAb, he drives scientific strategy, technology development and innovation in recombinant monoclonal antibodies and cancer diagnostic solutions.</p>
-            </div>
-          </article>
-          <article class="person">
-            <LeadershipPortrait image="srinivas-reddy" name="Dr. P. Srinivas Reddy" />
-            <div class="person-copy">
-              <p class="role">Leadership Team</p>
-              <h3>Dr. P. Srinivas Reddy</h3>
-              <p>Dr. Reddy contributes to Nova mAb’s strategic direction and organizational development, helping build a sustainable biotechnology company.</p>
-            </div>
-          </article>
+          {leadership.map((person, index) => (
+            <article class="person" id={person.id}>
+              <LeadershipPortrait image={person.image} name={person.name} priority={index === 0} />
+              <div class="person-copy">
+                <p class="role">{person.role}</p>
+                <h3>{person.name}</h3>
+                <p>{person.bio}</p>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>

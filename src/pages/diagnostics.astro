@@ -1,4 +1,5 @@
 ---
+import ResponsiveImage from "../components/ResponsiveImage.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import PageMasthead from "../components/PageMasthead.astro";
 import CallToAction from "../components/CallToAction.astro";
@@ -10,7 +11,7 @@ const focusAreas = [
   { id: "ihc", title: "Immunohistochemistry solutions", body: "Development and validation of primary antibodies and IHC solutions for pathology laboratories and hospitals." },
 ];
 ---
-<SiteLayout title="Diagnostic focus | Nova mAb Biosciences" description="Explore Nova mAb’s recombinant antibody development and early IHC feasibility research across six cancer diagnostic markers." currentPage="/diagnostics">
+<SiteLayout currentPage="/diagnostics">
   <PageMasthead title="Diagnostic focus" description="Recombinant antibody development for cancer biomarker detection, pathology and immunohistochemistry." image="/assets/tissue-staining.webp" caption="Illustrative tissue micrograph" />
   <section class="section" id="proof-of-concept" aria-labelledby="poc-title">
     <div class="shell">
@@ -18,14 +19,14 @@ const focusAreas = [
         <div><p class="eyebrow">Research evidence</p><h2 id="poc-title">Six-marker IHC proof of concept</h2></div>
         <div class="body-copy">
           <p>Nova mAb completed initial proof-of-concept work on human tissue samples for SMA, Desmin, ER, PR, CK7 and CK20. The images show examples from this feasibility work. The patterns below describe the expected staining for each marker.</p>
-          <p class="evidence-note">Research stage: initial feasibility. Contact Us for current development status.</p>
+          <p class="evidence-note">Research stage: initial feasibility. <a class="context-link" href="/contact#diagnostic-enquiries">Contact Us</a> for current development status.</p>
         </div>
       </div>
       <div class="marker-grid">
         {ihcMarkers.map((marker) => (
           <article class="marker" id={marker.id}>
             <a class="marker-image" href={markerImage(marker.id)} aria-label={`Open the ${marker.symbol} staining image at full size`}>
-              <img loading="lazy" src={markerImage(marker.id)} width={marker.width} height={marker.height} alt={`Proof-of-concept IHC staining image for ${marker.name}`}>
+              <ResponsiveImage widths={[180, 400, 640]} sizes="(max-width: 520px) 90vw, (max-width: 800px) 46vw, (max-width: 1360px) 31vw, 418px" loading="lazy" src={markerImage(marker.id)} alt={`Proof-of-concept IHC staining image for ${marker.name}`} />
             </a>
             <div class="marker-copy">
               <h3>{marker.name} {marker.name !== marker.symbol && <span>({marker.symbol})</span>}</h3>
@@ -48,7 +49,7 @@ const focusAreas = [
         ))}
       </div>
       <figure class="ihc-reference">
-        <img src="/assets/ihc-comparison.webp" width="920" height="707" loading="lazy" alt="Illustrative comparison of negative and positive estrogen and progesterone receptor staining">
+        <ResponsiveImage widths={[480, 880]} sizes="(max-width: 960px) 93vw, 880px" src="/assets/ihc-comparison.webp" loading="lazy" alt="Illustrative comparison of negative and positive estrogen and progesterone receptor staining" />
         <figcaption>Illustrative comparison of positive and negative ER and PR staining.</figcaption>
       </figure>
     </div>
