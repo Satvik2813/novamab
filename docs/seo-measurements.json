@@ -1,0 +1,1372 @@
+{
+  "baselineCommit": "8114e2748532c3b71b9f5eb104cccbcba13997b4",
+  "measuredCommit": "c484ec3c8244b686d7b6f846f771ecc25c112ec7",
+  "runs": {
+    "before": {
+      "home": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/",
+        "time": "2026-12-06T06:38:48.625Z",
+        "scores": {
+          "performance": 98,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1828.5319999999997,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 1828.5319999999997
+        },
+        "issues": [
+          [
+            "first-contentful-paint",
+            "1.8 s",
+            null
+          ],
+          [
+            "largest-contentful-paint",
+            "1.8 s",
+            null
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 530 KiB",
+            [
+              "div.shell > div.evidence-preview > figure > img",
+              "div.shell > div.work-grid > article.work-card > img",
+              "header.header > div.shell > a.brand > img",
+              "main#main > section.home-hero > picture.hero-photo > img",
+              "div.shell > div.evidence-preview > figure > img",
+              "div.shell > div.evidence-preview > figure > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 790 ms",
+            [
+              "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap",
+              "https://novamab.vercel.app/_astro/SiteLayout.DnhETjio.css"
+            ]
+          ]
+        ]
+      },
+      "company": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/company",
+        "time": "2026-12-06T06:38:57.613Z",
+        "scores": {
+          "performance": 98,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 92
+        },
+        "metrics": {
+          "largest-contentful-paint": 1872.8991,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 1872.8991
+        },
+        "issues": [
+          [
+            "first-contentful-paint",
+            "1.9 s",
+            null
+          ],
+          [
+            "largest-contentful-paint",
+            "1.9 s",
+            null
+          ],
+          [
+            "robots-txt",
+            "",
+            null
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 70 KiB",
+            [
+              "header.header > div.shell > a.brand > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 910 ms",
+            [
+              "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap",
+              "https://novamab.vercel.app/_astro/SiteLayout.DnhETjio.css"
+            ]
+          ]
+        ]
+      },
+      "technology": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/technology",
+        "time": "2026-12-06T06:39:51.561Z",
+        "scores": {
+          "performance": 90,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2276.0640000000003,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 2276.0640000000003
+        },
+        "issues": [
+          [
+            "first-contentful-paint",
+            "2.3 s",
+            null
+          ],
+          [
+            "largest-contentful-paint",
+            "2.3 s",
+            null
+          ],
+          [
+            "speed-index",
+            "6.4 s",
+            null
+          ],
+          [
+            "interactive",
+            "2.3 s",
+            null
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 171 KiB",
+            [
+              "div.shell > figure > a > img",
+              "header.header > div.shell > a.brand > img",
+              "body > main#main > section.masthead > img.masthead-photo"
+            ]
+          ],
+          [
+            "lcp-breakdown-insight",
+            "",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 980 ms",
+            [
+              "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap",
+              "https://novamab.vercel.app/_astro/SiteLayout.DnhETjio.css"
+            ]
+          ]
+        ]
+      },
+      "diagnostics": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/diagnostics",
+        "time": "2026-12-06T06:40:03.269Z",
+        "scores": {
+          "performance": 90,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2828.0812,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.1148884629141949,
+          "first-contentful-paint": 1958.582
+        },
+        "issues": [
+          [
+            "first-contentful-paint",
+            "2.0 s",
+            null
+          ],
+          [
+            "largest-contentful-paint",
+            "2.8 s",
+            null
+          ],
+          [
+            "speed-index",
+            "2.0 s",
+            null
+          ],
+          [
+            "cumulative-layout-shift",
+            "0.115",
+            [
+              ""
+            ]
+          ],
+          [
+            "interactive",
+            "2.9 s",
+            null
+          ],
+          [
+            "layout-shifts",
+            "1 layout shift found",
+            [
+              "body > main#main"
+            ]
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "cls-culprits-insight",
+            "",
+            [
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 899 KiB",
+            [
+              "div.marker-grid > article#ck20 > a.marker-image > img",
+              "div.marker-grid > article#pr > a.marker-image > img",
+              "div.marker-grid > article#ck7 > a.marker-image > img",
+              "body > main#main > section.masthead > img.masthead-photo",
+              "header.header > div.shell > a.brand > img",
+              "div.marker-grid > article#sma > a.marker-image > img",
+              "div.marker-grid > article#desmin > a.marker-image > img",
+              "div.marker-grid > article#er > a.marker-image > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 850 ms",
+            [
+              "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap",
+              "https://novamab.vercel.app/_astro/SiteLayout.DnhETjio.css"
+            ]
+          ]
+        ]
+      },
+      "leadership": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/leadership",
+        "time": "2026-12-06T06:40:11.388Z",
+        "scores": {
+          "performance": 82,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2956.6357750000043,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 2252.972750000004
+        },
+        "issues": [
+          [
+            "first-contentful-paint",
+            "2.3 s",
+            null
+          ],
+          [
+            "largest-contentful-paint",
+            "3.0 s",
+            null
+          ],
+          [
+            "speed-index",
+            "28.6 s",
+            null
+          ],
+          [
+            "interactive",
+            "3.0 s",
+            null
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 248 KiB",
+            [
+              "header.header > div.shell > a.brand > img",
+              "div.team-grid > article.person > picture > img",
+              "div.team-grid > article.person > picture > img",
+              "div.team-grid > article.person > picture > img",
+              "div.team-grid > article.person > picture > img"
+            ]
+          ],
+          [
+            "lcp-breakdown-insight",
+            "",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "lcp-discovery-insight",
+            "",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 960 ms",
+            [
+              "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap",
+              "https://novamab.vercel.app/_astro/SiteLayout.DnhETjio.css"
+            ]
+          ]
+        ]
+      },
+      "partnerships": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/partnerships",
+        "time": "2026-12-06T06:40:39.318Z",
+        "scores": {
+          "performance": 98,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 92
+        },
+        "metrics": {
+          "largest-contentful-paint": 1837.5574000000001,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.01992637495241696,
+          "first-contentful-paint": 1837.5574000000001
+        },
+        "issues": [
+          [
+            "first-contentful-paint",
+            "1.8 s",
+            null
+          ],
+          [
+            "largest-contentful-paint",
+            "1.8 s",
+            null
+          ],
+          [
+            "robots-txt",
+            "",
+            null
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 70 KiB",
+            [
+              "header.header > div.shell > a.brand > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 930 ms",
+            [
+              "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap",
+              "https://novamab.vercel.app/_astro/SiteLayout.DnhETjio.css"
+            ]
+          ]
+        ]
+      },
+      "contact": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/contact",
+        "time": "2026-12-06T06:40:48.226Z",
+        "scores": {
+          "performance": 98,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1837.6882,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 1837.6882
+        },
+        "issues": [
+          [
+            "first-contentful-paint",
+            "1.8 s",
+            null
+          ],
+          [
+            "largest-contentful-paint",
+            "1.8 s",
+            null
+          ],
+          [
+            "label-content-name-mismatch",
+            "",
+            [
+              "div.shell > div.location-grid > article.location-card > a.text-link",
+              "div.shell > div.location-grid > article.location-card > a.text-link"
+            ]
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 70 KiB",
+            [
+              "header.header > div.shell > a.brand > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 850 ms",
+            [
+              "https://novamab.vercel.app/_astro/SiteLayout.DnhETjio.css",
+              "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+            ]
+          ]
+        ]
+      }
+    },
+    "final": {
+      "home": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/",
+        "time": "2026-12-06T06:53:53.568Z",
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1714.8,
+          "total-blocking-time": 76,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 1189.8
+        },
+        "issues": [
+          [
+            "first-contentful-paint",
+            "1.2 s",
+            null
+          ],
+          [
+            "largest-contentful-paint",
+            "1.7 s",
+            null
+          ],
+          [
+            "total-blocking-time",
+            "80 ms",
+            null
+          ],
+          [
+            "max-potential-fid",
+            "120 ms",
+            null
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 250 KiB",
+            [
+              "div.shell > div.work-grid > article.work-card > img",
+              "div.shell > div.evidence-preview > figure > img",
+              "main#main > section.home-hero > picture.hero-photo > img",
+              "div.shell > div.evidence-preview > figure > img",
+              "div.shell > div.evidence-preview > figure > img",
+              "header.header > div.shell > a.brand > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 120 ms",
+            [
+              "https://novamab.vercel.app/_astro/SiteLayout.BBvVMYx0.css"
+            ]
+          ]
+        ]
+      },
+      "company": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/company",
+        "time": "2026-12-06T06:54:02.070Z",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1270.8389,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 970.8389
+        },
+        "issues": [
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 31 KiB",
+            [
+              "section#about > div.shell > div.company-photo > img",
+              "header.header > div.shell > a.brand > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 90 ms",
+            [
+              "https://novamab.vercel.app/_astro/SiteLayout.BBvVMYx0.css"
+            ]
+          ]
+        ]
+      },
+      "technology": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/technology",
+        "time": "2026-12-06T06:54:09.004Z",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1476.3213,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 1176.3213
+        },
+        "issues": [
+          [
+            "first-contentful-paint",
+            "1.2 s",
+            null
+          ],
+          [
+            "max-potential-fid",
+            "90 ms",
+            null
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 46 KiB",
+            [
+              "div.shell > figure > a > img",
+              "header.header > div.shell > a.brand > img",
+              "body > main#main > section.masthead > img.masthead-photo"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 140 ms",
+            [
+              "https://novamab.vercel.app/_astro/SiteLayout.BBvVMYx0.css"
+            ]
+          ]
+        ]
+      },
+      "diagnostics": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/diagnostics",
+        "time": "2026-12-06T06:54:16.730Z",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1917.9641000000001,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 1017.9641
+        },
+        "issues": [
+          [
+            "largest-contentful-paint",
+            "1.9 s",
+            null
+          ],
+          [
+            "bf-cache",
+            "3 failure reasons",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 327 KiB",
+            [
+              "body > main#main > section.masthead > img.masthead-photo",
+              "div.marker-grid > article#ck20 > a.marker-image > img",
+              "div.marker-grid > article#pr > a.marker-image > img",
+              "div.marker-grid > article#ck7 > a.marker-image > img",
+              "div.marker-grid > article#sma > a.marker-image > img",
+              "div.marker-grid > article#desmin > a.marker-image > img",
+              "header.header > div.shell > a.brand > img",
+              "div.marker-grid > article#er > a.marker-image > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 140 ms",
+            [
+              "https://novamab.vercel.app/_astro/SiteLayout.BBvVMYx0.css"
+            ]
+          ]
+        ]
+      },
+      "leadership": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/leadership",
+        "time": "2026-12-06T06:54:23.946Z",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1259.187,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 959.187
+        },
+        "issues": [
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 13 KiB",
+            [
+              "header.header > div.shell > a.brand > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 150 ms",
+            [
+              "https://novamab.vercel.app/_astro/SiteLayout.BBvVMYx0.css"
+            ]
+          ]
+        ]
+      },
+      "partnerships": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/partnerships",
+        "time": "2026-12-06T06:54:30.753Z",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1263.2393,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 963.2393
+        },
+        "issues": [
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 13 KiB",
+            [
+              "header.header > div.shell > a.brand > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 150 ms",
+            [
+              "https://novamab.vercel.app/_astro/SiteLayout.BBvVMYx0.css"
+            ]
+          ]
+        ]
+      },
+      "contact": {
+        "version": "13.7.0",
+        "final": "https://novamab.vercel.app/contact",
+        "time": "2026-12-06T06:54:37.600Z",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 955.2435,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "first-contentful-paint": 955.2435
+        },
+        "issues": [
+          [
+            "max-potential-fid",
+            "90 ms",
+            null
+          ],
+          [
+            "bf-cache",
+            "2 failure reasons",
+            [
+              "",
+              ""
+            ]
+          ],
+          [
+            "image-delivery-insight",
+            "Est savings of 13 KiB",
+            [
+              "header.header > div.shell > a.brand > img"
+            ]
+          ],
+          [
+            "network-dependency-tree-insight",
+            "",
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "render-blocking-insight",
+            "Est savings of 140 ms",
+            [
+              "https://novamab.vercel.app/_astro/SiteLayout.BBvVMYx0.css"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "diagnosticsRepeats": [
+    {
+      "version": "13.7.0",
+      "final": "https://novamab.vercel.app/diagnostics",
+      "time": "2026-12-06T06:54:49.834Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 1918.496,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0,
+        "first-contentful-paint": 1018.496
+      },
+      "issues": [
+        [
+          "largest-contentful-paint",
+          "1.9 s",
+          null
+        ],
+        [
+          "interactive",
+          "1.9 s",
+          null
+        ],
+        [
+          "bf-cache",
+          "3 failure reasons",
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        [
+          "image-delivery-insight",
+          "Est savings of 327 KiB",
+          [
+            "body > main#main > section.masthead > img.masthead-photo",
+            "div.marker-grid > article#ck20 > a.marker-image > img",
+            "div.marker-grid > article#pr > a.marker-image > img",
+            "div.marker-grid > article#ck7 > a.marker-image > img",
+            "div.marker-grid > article#sma > a.marker-image > img",
+            "div.marker-grid > article#desmin > a.marker-image > img",
+            "header.header > div.shell > a.brand > img",
+            "div.marker-grid > article#er > a.marker-image > img"
+          ]
+        ],
+        [
+          "network-dependency-tree-insight",
+          "",
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        [
+          "render-blocking-insight",
+          "Est savings of 130 ms",
+          [
+            "https://novamab.vercel.app/_astro/SiteLayout.BBvVMYx0.css"
+          ]
+        ]
+      ]
+    },
+    {
+      "version": "13.7.0",
+      "final": "https://novamab.vercel.app/diagnostics",
+      "time": "2026-12-06T06:55:03.015Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 1923.9120000000003,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0,
+        "first-contentful-paint": 1023.912
+      },
+      "issues": [
+        [
+          "largest-contentful-paint",
+          "1.9 s",
+          null
+        ],
+        [
+          "max-potential-fid",
+          "80 ms",
+          null
+        ],
+        [
+          "interactive",
+          "1.9 s",
+          null
+        ],
+        [
+          "bf-cache",
+          "3 failure reasons",
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        [
+          "image-delivery-insight",
+          "Est savings of 327 KiB",
+          [
+            "body > main#main > section.masthead > img.masthead-photo",
+            "div.marker-grid > article#ck20 > a.marker-image > img",
+            "div.marker-grid > article#pr > a.marker-image > img",
+            "div.marker-grid > article#ck7 > a.marker-image > img",
+            "div.marker-grid > article#sma > a.marker-image > img",
+            "div.marker-grid > article#desmin > a.marker-image > img",
+            "header.header > div.shell > a.brand > img",
+            "div.marker-grid > article#er > a.marker-image > img"
+          ]
+        ],
+        [
+          "network-dependency-tree-insight",
+          "",
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        [
+          "render-blocking-insight",
+          "Est savings of 140 ms",
+          [
+            "https://novamab.vercel.app/_astro/SiteLayout.BBvVMYx0.css"
+          ]
+        ]
+      ]
+    }
+  ],
+  "productionCrawl": {
+    "pages": [
+      [
+        "/",
+        9,
+        3
+      ],
+      [
+        "/company",
+        3,
+        4
+      ],
+      [
+        "/technology",
+        4,
+        4
+      ],
+      [
+        "/diagnostics",
+        10,
+        4
+      ],
+      [
+        "/leadership",
+        6,
+        8
+      ],
+      [
+        "/partnerships",
+        3,
+        4
+      ],
+      [
+        "/contact",
+        2,
+        4
+      ]
+    ],
+    "redirects": 20,
+    "links": 146,
+    "assets": 92,
+    "external": [
+      "https://maps.app.goo.gl/7DzhF6kJuA9jJFcP8?g_st=aw",
+      "https://www.google.com/maps/search/?api=1&query=Annexe%20II%2C%20Medical%20Biotechnology%2C%20AIC-CCMB%2C%20Uppal%20Road%2C%20Hyderabad%2C%20Telangana%2C%20India"
+    ],
+    "mail": [
+      "bd@novamabbio.com",
+      "info@novamabbio.com",
+      "mukesh.gandhari@novamabbio.com"
+    ]
+  },
+  "externalDirections": [
+    [
+      "https://www.google.com/maps/search/?api=1&query=Annexe%20II%2C%20Medical%20Biotechnology%2C%20AIC-CCMB%2C%20Uppal%20Road%2C%20Hyderabad%2C%20Telangana%2C%20India",
+      200,
+      "https://www.google.com/maps/search/?api=1&query=Annexe%20II%2C%20Medical%20Biotechnology%2C%20AIC-CCMB%2C%20Uppal%20Road%2C%20Hyderabad%2C%20Telangana%2C%20India"
+    ],
+    [
+      "https://maps.app.goo.gl/7DzhF6kJuA9jJFcP8?g_st=aw",
+      "unverified",
+      "page.goto: Timeout 16000ms exceeded."
+    ]
+  ],
+  "viewportComparisons": [
+    {
+      "width": 1440,
+      "route": "/",
+      "delta": 0,
+      "diff": 0.3915444632449709,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "/company",
+      "delta": 0,
+      "diff": 0.14347835562529576,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "/technology",
+      "delta": 0.03125,
+      "diff": 0.15357070089649552,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "/diagnostics",
+      "delta": 0.265625,
+      "diff": 1.1420413158994567,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "/leadership",
+      "delta": 0,
+      "diff": 0.1720332167129127,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "/partnerships",
+      "delta": 0,
+      "diff": 0.011625378676829863,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "delta": 0,
+      "diff": 0.008501478596415306,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "delta": 0,
+      "diff": 0.5255476323639076,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 768,
+      "route": "/company",
+      "delta": 0,
+      "diff": 0.1428046717987367,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 768,
+      "route": "/technology",
+      "delta": 0.015625,
+      "diff": 0.22528722258723902,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 768,
+      "route": "/diagnostics",
+      "delta": 0.203125,
+      "diff": 1.2322301313698785,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 768,
+      "route": "/leadership",
+      "delta": 0,
+      "diff": 0.17876903105464811,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 768,
+      "route": "/partnerships",
+      "delta": 0,
+      "diff": 0.10328815261044176,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 768,
+      "route": "/contact",
+      "delta": 0,
+      "diff": 0.01742393092105263,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "delta": 0,
+      "diff": 0.6378532309380984,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/company",
+      "delta": 0,
+      "diff": 0.10131699717906614,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/technology",
+      "delta": 0.3125,
+      "diff": 2.7698521231854567,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/diagnostics",
+      "delta": 0.09375,
+      "diff": 0.8717416060539269,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/leadership",
+      "delta": 0,
+      "diff": 0.32285940017032455,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/partnerships",
+      "delta": 0,
+      "diff": 0.14201087150877945,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "delta": 0,
+      "diff": 0.025352132524432608,
+      "fonts": [
+        "DM Sans",
+        "Manrope"
+      ]
+    }
+  ]
+}
