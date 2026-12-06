@@ -1,0 +1,12 @@
+---
+interface Props {
+  image: string;
+  name: string;
+}
+
+const { image, name } = Astro.props;
+---
+<picture>
+  <source media="(width > 78em)" srcset={`/assets/${image}-tall.webp`} width="640" height="968" />
+  <img src={`/assets/${image}.webp`} width="1240" height="800" loading="lazy" alt={name} />
+</picture>
