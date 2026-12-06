@@ -26,7 +26,7 @@ const focusAreas = [
         {ihcMarkers.map((marker) => (
           <article class="marker" id={marker.id}>
             <a class="marker-image" href={markerImage(marker.id)} aria-label={`Open the ${marker.symbol} staining image at full size`}>
-              <ResponsiveImage widths={[180, 400, 640]} sizes="(max-width: 520px) 90vw, (max-width: 800px) 46vw, (max-width: 1360px) 31vw, 418px" loading="lazy" src={markerImage(marker.id)} alt={`Proof-of-concept IHC staining image for ${marker.name}`} />
+              <ResponsiveImage widths={[144, 216, 320, 480, 640]} sizes="(max-width: 520px) 46vw, (max-width: 800px) 24vw, (max-width: 1360px) 16vw, 215px" loading="lazy" src={markerImage(marker.id)} alt={`Proof-of-concept IHC staining image for ${marker.name}`} />
             </a>
             <div class="marker-copy">
               <h3>{marker.name} {marker.name !== marker.symbol && <span>({marker.symbol})</span>}</h3>
