@@ -2,7 +2,7 @@ export const pages = {
   "/": {
     label: "Home",
     title: "Nova mAb Biosciences | Recombinant Antibodies for Cancer Diagnostics",
-    description: "Nova mAb Biosciences develops recombinant monoclonal antibodies in Hyderabad, India, for cancer biomarker detection and tissue-based immunohistochemistry (IHC).",
+    description: "Nova mAb Biosciences develops recombinant antibodies in Hyderabad, India. Our research focuses on detecting cancer biomarkers in tissue samples.",
     preview: "brand",
   },
   "/company": {
