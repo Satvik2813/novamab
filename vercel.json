@@ -6,6 +6,12 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "novamab.vercel.app" }],
+      "destination": "https://novamabbio.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "novamab.vercel.app" }],
       "destination": "https://novamabbio.com/:path*",
